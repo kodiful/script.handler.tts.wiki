@@ -1,4 +1,4 @@
-xbmc.executebuiltinのRunPluginインタフェースを用いて、音声合成ソフトウェアラッパー（script.tts.wrapper）を起動します。
+RunPluginビルトイン関数を用いて、Kodiアドインから音声合成ソフトウェアラッパー（script.tts.wrapper）を起動できます。
 以下は“hello”を音声合成して発話する簡単な実行例です。
 
 <pre>

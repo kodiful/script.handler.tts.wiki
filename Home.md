@@ -19,7 +19,7 @@ brew install open-jtalk
 
 ### 一般設定
 
-![アドオン設定画面（一般設定）](wiki/img/settings_m3u.png)
+![アドオン設定画面（一般設定）](wiki/img/settings_general.png)
 
 #### iTunes Music Library.xmlへのパス
 
@@ -42,9 +42,9 @@ macOS：変換前のパス="file://"、変換後のパス=""
 
 ***
 
-### HTML変換設定
+### eSpeak
 
-![アドオン設定画面（HTML変換設定）](wiki/img/settings_html.png)
+![アドオン設定画面（HTML変換設定）](wiki/img/settings_espeak.png)
 
 #### プレイリストをHTMLに変換する
 
@@ -56,9 +56,9 @@ HTMLファイルを生成する場合は、これをチェックしてくださ�
 
 ***
 
-### 変換実行
+### OpenJTalk
 
-![アドオン設定画面（変換実行）](wiki/img/settings_convert.png)
+![アドオン設定画面（変換実行）](wiki/img/settings_openjtalk.png)
 
 #### 実行
 
@@ -66,8 +66,6 @@ HTMLファイルを生成する場合は、これをチェックしてくださ�
 
 ***
 
-### 導入してみて
+### その他
 
-全部で25,000余りの音楽コンテンツがありますが、変換処理は数分で完了しました。変換後は、テレビリモコンを使って、テレビ画面上でKodiのプレイリストとしてブラウズ、選択し、コンテンツ再生しています。（PCよりは）よい音で聴くことができるようになりました。
-
-また、ここで生成したHTMLファイルをウェブサーバにアップロードして、出先からスマホで確認できるようにしたので、購入済みのCDをうっかり二度買いすることがなくなりました。
+![アドオン設定画面（変換実行）](wiki/img/settings_others.png)

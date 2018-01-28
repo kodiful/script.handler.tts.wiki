@@ -11,31 +11,33 @@
 
 （※１）指定できる言語
 
-* Afrikaans
-* Catalan
-* Croatian
-* Czech
-* Danish
-* Dutch
-* English
-* Finnish
-* French
-* German
-* Greek
-* Hungarian
-* Italian
-* Japanese
-* Kannada
-* Latvian
-* Polish
-* Portuguese
-* Romanian
-* Slovak
-* Spanish
-* Swahihi
-* Swedish
-* Tamil
-* Turkish
+|変数名|言語|
+|:---|:---|
+|Afrikaans|アフリカーンス語|
+|Catalan|カタロニア語|
+|Croatian|クロアチア語|
+|Czech|チェコ語|
+|Danish|デンマーク語|
+|Dutch|オランダ語|
+|English|英語|
+|Finnish|フィンランド語|
+|French|フランス語|
+|German|ドイツ語|
+|Greek|ギリシャ語|
+|Hungarian|ハンガリー語|
+|Italian|イタリア語|
+|Japanese|日本語|
+|Kannada|カンナダ語|
+|Latvian|ラトビア語|
+|Polish|ポーランド語|
+|Portuguese|ポルトガル|
+|Romanian|ルーマニア語|
+|Slovak|スロバキア語|
+|Spanish|スペイン語|
+|Swahihi|スワヒリ語|
+|Swedish|スウェーデン語|
+|Tamil|タミル語|
+|Turkish|トルコ語|
 
 （※２）音量
 

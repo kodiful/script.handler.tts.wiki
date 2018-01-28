@@ -23,15 +23,47 @@ brew install open-jtalk
 
 #### 言語
 
-アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
+音声合成の対象言語をから選択してください。
+言語は以下から選択できます。
+
+* Afrikaans
+* Catalan
+* Croatian
+* Czech
+* Danish
+* Dutch
+* English
+* Finnish
+* French
+* German
+* Greek
+* Hungarian
+* Italian
+* Japanese
+* Kannada
+* Latvian
+* Polish
+* Portuguese
+* Romanian
+* Slovak
+* Spanish
+* Swahihi
+* Swedish
+* Tamil
+* Turkish
+
+autoを選択すると、[langdetect](https://pypi.python.org/pypi/langdetect)を用いて、入力文字列から言語を自動判定します。
+
+Japaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
+Japanese以外を選択した場合は、音声合成ソフトウェアとしてeSpeakが使用されます。
 
 #### 音量
 
-これをチェックしてください。
+音声合成の発話音量を選択してください。
 
 #### 速度
 
-置換すべき文字列の部分と、これを置換する文字列をそれぞれ設定してください。
+音声合成の発話速度を選択してください。
 
 ***
 

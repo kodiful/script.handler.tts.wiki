@@ -45,7 +45,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 |フィンランド語|Finnish||
 |フランス語|French||
 |ポーランド語|Polish||
-|ポルトガル|Portuguese||
+|ポルトガル語|Portuguese||
 |ラトビア語|Latvian||
 |ルーマニア語|Romanian||
 |英語|English||

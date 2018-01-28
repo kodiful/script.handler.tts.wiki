@@ -50,6 +50,9 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 |英語|English|
 |日本語|Japanese|
 
+言語としてJapaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
+Japanese以外を選択した場合は、音声合成ソフトウェアとしてeSpeakが使用されます。
+
 #### （※２）音量
 
 指定した値（amp）は以下のように変換され、各音声合成ソフトウェアのオプションとして引き渡されます。

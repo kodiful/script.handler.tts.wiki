@@ -12,6 +12,32 @@
 （※1）指定できる言語
 
 
+* Afrikaans
+* Catalan
+* Croatian
+* Czech
+* Danish
+* Dutch
+* English
+* Finnish
+* French
+* German
+* Greek
+* Hungarian
+* Italian
+* Japanese
+* Kannada
+* Latvian
+* Polish
+* Portuguese
+* Romanian
+* Slovak
+* Spanish
+* Swahihi
+* Swedish
+* Tamil
+* Turkish
+
 
 <pre>
 url = 'plugin://script.tts.wrapper/?lang={lang}&text={text}&quiet={quiet}&wav_file={wav_file}'.format(

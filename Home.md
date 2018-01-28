@@ -28,31 +28,33 @@ brew install open-jtalk
 autoを選択すると、[langdetect](https://pypi.python.org/pypi/langdetect)を用いて、入力文字列から音声合成する言語を自動判定します。
 言語を指定したい場合は以下から選択できます。
 
-* Afrikaans
-* Catalan
-* Croatian
-* Czech
-* Danish
-* Dutch
-* English
-* Finnish
-* French
-* German
-* Greek
-* Hungarian
-* Italian
-* Japanese
-* Kannada
-* Latvian
-* Polish
-* Portuguese
-* Romanian
-* Slovak
-* Spanish
-* Swahihi
-* Swedish
-* Tamil
-* Turkish
+|言語|値|
+|:---|:---|
+|アフリカーンス語|Afrikaans|
+|イタリア語|Italian|
+|オランダ語|Dutch|
+|カタロニア語|Catalan|
+|カンナダ語|Kannada|
+|ギリシャ語|Greek|
+|クロアチア語|Croatian|
+|スウェーデン語|Swedish|
+|スペイン語|Spanish|
+|スロバキア語|Slovak|
+|スワヒリ語|Swahihi|
+|タミル語|Tamil|
+|チェコ語|Czech|
+|デンマーク語|Danish|
+|ドイツ語|German|
+|トルコ語|Turkish|
+|ハンガリー語|Hungarian|
+|フィンランド語|Finnish|
+|フランス語|French|
+|ポーランド語|Polish|
+|ポルトガル語|Portuguese|
+|ラトビア語|Latvian|
+|ルーマニア語|Romanian|
+|英語|English|
+|日本語|Japanese|
 
 言語としてJapaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
 Japanese以外を選択した場合は、音声合成ソフトウェアとしてeSpeakが使用されます。

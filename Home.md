@@ -1,7 +1,7 @@
 ## Kodiアドオン：音声合成ソフトウェアラッパー
 
 音声合成ソフトウェアラッパーは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)、および英仏独ほかの多国語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、他のKodiアドオンから利用するためのラッパーです。
-他のKodiアドオンからの利用については[こちら](他のKodiアドオンからの利用について)をご覧ください。
+他のKodiアドオンからの利用については[こちら](APIについて)をご覧ください。
 
 事前に[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)をインストールしてください。
 macOSでは、それぞれ、

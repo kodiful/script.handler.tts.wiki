@@ -1,3 +1,17 @@
+
+|パラメータ|内容|
+|:---|:---|
+|lang|自動判定する場合はautoを指定してください
+言語を指定する場合は以下から指定してください
+|
+|amp|発話音量（標準1.0）|
+|speed|発話速度（標準1.0）|
+|text|音声合成する文字列（直接指定）|
+|txt_file|音声合成する文字列を記述したファイル|
+|quiet|音声合成結果をファイル出力するのみで再生しない場合はtrueを指定してください|
+|wav_file|音声合成結果を出力するファイル|
+
+
 <pre>
 url = 'plugin://script.tts.wrapper/?lang={lang}&text={text}&quiet={quiet}&wav_file={wav_file}'.format(
         lang = 'auto',

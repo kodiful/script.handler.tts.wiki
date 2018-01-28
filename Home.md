@@ -1,8 +1,19 @@
-## Kodiアドオン：iTunesプレイリストコンバータ
+## Kodiアドオン：音声合成ラッパー
 
-iTunesプレイリストコンバータは、iTunesが管理しているライブラリ（iTunes Music Library）を、Kodiのプレイリストファイル（m3uファイル）に変換する機能、および、HTMLファイル（htmlファイル）に変換する機能を提供します。
+音声合成ラッパーは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)や、英仏独ほかの多国語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、他のKodiアドオンから利用するためのミドルウェアです。
 
-アドオン設定画面の「一般設定」「HTML変換設定」で設定を行った後、「変換実行」で「実行」を選択すると変換が始まりファイルが生成されます。
+事前に、[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)のインストールが必要です。
+macOSでは、それぞれ、
+<pre>
+brew install espeak
+</pre>
+<pre>
+brew install open-jtalk
+</pre>
+でインストールできます。
+
+アドオン設定画面で各音声合成ソフトウェアの実行ファイルのパスを設定してください。
+
 
 これらの設定はアドオン設定画面からいつでも変更することができます。「実行」の都度、古いファイルは削除され、新しいファイルが生成されます。
 

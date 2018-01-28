@@ -1,4 +1,4 @@
-RunPluginビルトイン関数を用いて、Kodiアドインから音声合成ソフトウェアラッパー（script.tts.wrapper）を起動できます。
+RunPluginビルトイン関数を用いて、Kodiアドインから音声合成ソフトウェアラッパー（script.tts.wrapper）を利用できます。
 以下は“hello”を音声合成して発話する簡単な実行例です。
 
 <pre>

@@ -1,3 +1,11 @@
+xbmc.executebuiltinのRunPluginインタフェースを用いて、音声合成ソフトウェアラッパー（script.tts.wrapper）を起動します。
+以下は“hello”を音声合成して発話する簡単な実行例です。
+
+<pre>
+xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
+</pre>
+
+音声合成ソフトウェアラッパー（script.tts.wrapper）は以下の引数をサポートしています。
 
 |変数名|変数が指定する内容|変数を指定しない場合|
 |:---|:---|:---|

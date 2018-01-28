@@ -9,36 +9,38 @@
 |txt_file|音声合成する文字列を記述したテキストファイルの絶対パス|textの指定にしたがいます|
 |wav_file|音声合成結果の出力先とするファイルの絶対パス|ファイル出力されません|
 
+
 （※１）言語
 
-|値|言語|
-|:---|:---|
-|auto|textまたはtxt_fileの内容から自動判定|
-|Afrikaans|アフリカーンス語|
-|Catalan|カタロニア語|
-|Croatian|クロアチア語|
-|Czech|チェコ語|
-|Danish|デンマーク語|
-|Dutch|オランダ語|
-|English|英語|
-|Finnish|フィンランド語|
-|French|フランス語|
-|German|ドイツ語|
-|Greek|ギリシャ語|
-|Hungarian|ハンガリー語|
-|Italian|イタリア語|
-|Japanese|日本語|
-|Kannada|カンナダ語|
-|Latvian|ラトビア語|
-|Polish|ポーランド語|
-|Portuguese|ポルトガル|
-|Romanian|ルーマニア語|
-|Slovak|スロバキア語|
-|Spanish|スペイン語|
-|Swahihi|スワヒリ語|
-|Swedish|スウェーデン語|
-|Tamil|タミル語|
-|Turkish|トルコ語|
+|言語|値|備考|
+|:---|:---|:---|
+|自動判定|auto|textまたはtxt_fileの内容から自動判定|
+|アフリカーンス語|Afrikaans||
+|イタリア語|Italian||
+|オランダ語|Dutch||
+|カタロニア語|Catalan||
+|カンナダ語|Kannada||
+|ギリシャ語|Greek||
+|クロアチア語|Croatian||
+|スウェーデン語|Swedish||
+|スペイン語|Spanish||
+|スロバキア語|Slovak||
+|スワヒリ語|Swahihi||
+|タミル語|Tamil||
+|チェコ語|Czech||
+|デンマーク語|Danish||
+|ドイツ語|German||
+|トルコ語|Turkish||
+|ハンガリー語|Hungarian||
+|フィンランド語|Finnish||
+|フランス語|French||
+|ポーランド語|Polish||
+|ポルトガル|Portuguese||
+|ラトビア語|Latvian||
+|ルーマニア語|Romanian||
+|英語|English||
+|日本語|Japanese||
+
 
 （※２）音量
 
@@ -46,6 +48,7 @@
 |:---|:---|:---|
 |eSpeak|-a|amp*100|
 |OpenJTalk|-g|10*log(amp)/log(10)|
+
 
 （※３）速度
 

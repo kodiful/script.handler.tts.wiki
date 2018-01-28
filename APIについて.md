@@ -54,7 +54,9 @@
 |eSpeak|-s|speed*175|
 |OpenJTalk|-r|speed|
 
-#### 設定例
+***
+
+### 設定例
 
 <pre>
 url = 'plugin://script.tts.wrapper/?lang={lang}&text={text}&quiet={quiet}&wav_file={wav_file}'.format(

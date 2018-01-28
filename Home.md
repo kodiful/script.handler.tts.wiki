@@ -23,8 +23,9 @@ brew install open-jtalk
 
 #### 言語
 
-音声合成の対象言語をから選択してください。
-言語は以下から選択できます。
+音声合成する言語を選択してください。
+autoを選択すると、[langdetect](https://pypi.python.org/pypi/langdetect)を用いて、入力文字列から音声合成する言語を自動判定します。
+言語を指定したい場合は以下から選択できます。
 
 * Afrikaans
 * Catalan
@@ -52,9 +53,7 @@ brew install open-jtalk
 * Tamil
 * Turkish
 
-autoを選択すると、[langdetect](https://pypi.python.org/pypi/langdetect)を用いて、入力文字列から言語を自動判定します。
-
-Japaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
+言語としてJapaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
 Japanese以外を選択した場合は、音声合成ソフトウェアとしてeSpeakが使用されます。
 
 #### 音量

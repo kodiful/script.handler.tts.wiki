@@ -2,7 +2,7 @@
 
 音声合成ラッパーは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)や、英仏独ほかの多国語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、他のKodiアドオンから利用するためのミドルウェアです。
 
-事前に、[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)のインストールが必要です。
+事前に[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)をインストールしてください。
 macOSでは、それぞれ、
 <pre>
 brew install espeak

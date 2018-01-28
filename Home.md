@@ -26,7 +26,7 @@ brew install open-jtalk
 
 音声合成する言語を選択してください。
 autoを選択すると、[langdetect](https://pypi.python.org/pypi/langdetect)を用いて、入力文字列から音声合成する言語を自動判定します。
-言語を指定したい場合は以下から選択できます。
+言語を指定したい場合は以下から選択してください。
 
 |言語|値|
 |:---|:---|

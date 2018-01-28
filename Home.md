@@ -21,24 +21,17 @@ brew install open-jtalk
 
 ![アドオン設定画面（一般設定）](wiki/img/settings_general.png)
 
-#### iTunes Music Library.xmlへのパス
+#### 言語
 
 iTunes Music Library.xmlへのパス（Mac OS Xでは（"/Users/(username)/Music/iTunes/iTunes Music Library.xml"）を設定してください。アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
 
-#### ファイルパスを変換する
+#### 音量
 
 Kodiのプレイリストファイル（m3uファイル）に出力するコンテンツのファイルパスの形式が、iTunes Music Library.xmlに記述されているファイルパスの形式と異なる場合（ファイルパスの文字列を一部他の文字列と置換する必要がある場合）は、これをチェックしてください。
 
-#### 変換前のパス、変換後のパス
+#### 速度
 
 置換すべき文字列の部分と、これを置換する文字列をそれぞれ設定してください。
-
-私の環境では、以下の設定で変換ができていますが、OSやiTunesのバージョン、利用環境で差異があるかもしれないので注意してください。
-
-Windows 7：変換前のパス="file://localhost/"、変換後のパス=""
-
-macOS：変換前のパス="file://"、変換後のパス=""
-
 
 ***
 

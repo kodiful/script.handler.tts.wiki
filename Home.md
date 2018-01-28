@@ -1,6 +1,6 @@
 ## Kodiアドオン：音声合成ソフトウェアラッパー
 
-音声合成ソフトウェアラッパーは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)や、英仏独ほかの多国語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、他のKodiアドオンから利用するためのミドルウェアです。
+音声合成ソフトウェアラッパーは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)、および英仏独ほかの多国語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、他のKodiアドオンから利用するためのミドルウェアです。
 
 事前に[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)をインストールしてください。
 macOSでは、それぞれ、
@@ -23,11 +23,11 @@ brew install open-jtalk
 
 #### 言語
 
-iTunes Music Library.xmlへのパス（Mac OS Xでは（"/Users/(username)/Music/iTunes/iTunes Music Library.xml"）を設定してください。アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
+アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
 
 #### 音量
 
-Kodiのプレイリストファイル（m3uファイル）に出力するコンテンツのファイルパスの形式が、iTunes Music Library.xmlに記述されているファイルパスの形式と異なる場合（ファイルパスの文字列を一部他の文字列と置換する必要がある場合）は、これをチェックしてください。
+これをチェックしてください。
 
 #### 速度
 
@@ -70,3 +70,12 @@ OpenJTalkで使用するボイスファイルを指定してください。
 ### その他
 
 ![アドオン設定画面（変換実行）](wiki/img/settings_others.png)
+
+#### テスト文字列
+
+音声合成させたい文字列を指定してください。
+
+#### テスト
+
+これをクリックすると「テスト文字列」で指定した文字列を、アドオン設定にしたがって音声合成します。
+

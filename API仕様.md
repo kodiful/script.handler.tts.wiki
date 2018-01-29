@@ -7,7 +7,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 
 ***
 
-### APIの仕様
+### API仕様
 
 音声合成ソフトウェアラッパー（script.tts.wrapper）は以下の引数をサポートしています。
 

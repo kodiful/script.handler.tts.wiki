@@ -5,6 +5,8 @@ RunPluginビルトイン関数を用いて、Kodiアドインから音声合成�
 xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 </pre>
 
+***
+
 ### APIの仕様
 
 音声合成ソフトウェアラッパー（script.tts.wrapper）は以下の引数をサポートしています。

@@ -17,7 +17,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 |txt_file|音声合成する文字列を記述したテキストファイルの絶対パス|textの指定にしたがいます|
 |wav_file|音声合成結果の出力先とするファイルの絶対パス|ファイル出力されません|
 
-#### （※１）言語
+#### ※１言語
 
 各国語に対して以下の値を指定してください。
 自動判定する場合はautoを指定してください。
@@ -53,7 +53,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 言語としてJapaneseを選択した場合は、音声合成ソフトウェアとしてOpenJTalkが使用されます。
 Japanese以外を選択した場合は、音声合成ソフトウェアとしてeSpeakが使用されます。
 
-#### （※２）音量
+#### ※２音量
 
 指定した値（amp）は以下のように変換され、各音声合成ソフトウェアのオプションとして引き渡されます。
 
@@ -62,7 +62,7 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 |eSpeak|-a|amp*100|
 |OpenJTalk|-g|10*log(amp)/log(10)|
 
-#### （※３）速度
+#### ※３速度
 
 指定した値（speed）は以下のように変換され、各音声合成ソフトウェアのオプションとして引き渡されます。
 

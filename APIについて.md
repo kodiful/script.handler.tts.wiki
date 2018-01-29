@@ -85,6 +85,7 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 <pre>
 # 音声合成結果をWAV_FILEに出力
 xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&wav_file=%s)' % urllib.quote(WAV_FILE))
+# 出力ファイルの生成を確認
 while not os.path.exists(WAV_FILE):
   sleep(0.1)
 # 出力されたWAV_FILEを再生

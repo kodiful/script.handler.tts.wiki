@@ -79,8 +79,10 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 ファイル出力の完了を待って次の処理を実行するために、以下のように出力ファイルの有無をウォッチしてください。
 
 <pre>
-xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&wav_file=WAV_FILE)')
+# 音声合成結果をWAV_FILEに出力
+xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&wav_file=%s)' % urllib.quote(WAV_FILE))
 while not os.path.exists(WAV_FILE):
   sleep(0.1)
-# 出力されたWAV_FILEを用いた処理を実行
+# 出力されたWAV_FILEを再生
+xbmc.executebuiltin('PlayMedia(%s)' % WAV_FILE)
 </pre>

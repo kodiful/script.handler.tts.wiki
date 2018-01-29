@@ -16,7 +16,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 |lang|言語（※１）|アドオン設定の言語の指定にしたがいます|
 |amp|音量（0.0〜2.0、標準1.0、※２）|アドオン設定の音量の指定にしたがいます|
 |speed|速度（0.0〜3.0、標準1.0、※３）|アドオン設定の速度の指定にしたがいます|
-|quiet|音声合成結果を再生しない場合（ファイル出力するだけの場合）はtrueを、再生する場合はfalseを指定してください|音声合成結果を再生します|
+|silent|音声合成結果を再生しない場合（ファイル出力するだけの場合）はtrueを、再生する場合はfalseを指定してください|音声合成結果を再生します|
 |text|音声合成する文字列<br/>txt_fileが指定されている場合この指定は無視されます|アドオン設定のテスト文字列の指定にしたがいます|
 |txt_file|音声合成する文字列を記述したテキストファイルの絶対パス|textの指定にしたがいます|
 |wav_file|音声合成結果の出力先とするファイルの絶対パス|ファイル出力されません|
@@ -84,7 +84,7 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 
 <pre>
 # 音声合成結果をWAV_FILEに出力
-xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&quiet=true&wav_file=%s)' % urllib.quote(WAV_FILE))
+xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&silent=true&wav_file=%s)' % urllib.quote(WAV_FILE))
 # WAV_FILEの生成を確認
 while not os.path.exists(WAV_FILE):
   sleep(0.1)

@@ -70,3 +70,17 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 |:---|:---|:---|
 |eSpeak|-s|speed*175|
 |OpenJTalk|-r|speed|
+
+
+***
+
+### ファイル出力の完了を待つ
+
+ファイル出力の完了を待って次の処理を実行するために、以下のように出力ファイルの有無をウォッチしてください。
+
+<pre>
+xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello&wav_file=WAV_FILE)')
+while not os.path.exists(WAV_FILE):
+  sleep(0.1)
+# 出力されたWAV_FILEを用いた処理を実行
+</pre>

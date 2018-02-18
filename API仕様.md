@@ -2,14 +2,18 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから音声�
 以下は“hello”を音声合成して発話する簡単な実行例です。
 
 <pre>
-xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello)')
 </pre>
 
 ***
 
 ### API仕様
 
-音声合成ハンドラの引数は以下の通りです。
+音声合成ハンドラのアドオンIDおよび引数は以下の通りです。
+
+|アドオンID|
+|:---|
+|script.handler.tts|
 
 |引数名|内容|指定しない場合|
 |:---|:---|:---|

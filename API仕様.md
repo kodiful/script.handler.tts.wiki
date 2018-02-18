@@ -22,8 +22,8 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello)')
 |speed|速度（0.0〜3.0、標準1.0、※３）|アドオン設定の速度の指定にしたがいます|
 |silent|音声合成結果を再生しない場合（ファイル出力するだけの場合）はtrueを、再生する場合はfalseを指定してください|音声合成結果を再生します|
 |text|音声合成する文字列<br/>txt_fileが指定されている場合この指定は無視されます|アドオン設定のテスト文字列の指定にしたがいます|
-|txt_file|音声合成する文字列を記述したテキストファイルの絶対パス|textの指定にしたがいます|
-|wav_file|音声合成結果の出力先とするファイルの絶対パス|ファイル出力されません|
+|txtfile|音声合成する文字列を記述したテキストファイルの絶対パス|textの指定にしたがいます|
+|wavfile|音声合成結果の出力先とするファイルの絶対パス|ファイル出力されません|
 
 #### ※１　言語
 
@@ -87,11 +87,11 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 ファイル出力の完了を待って次の処理を実行するために、以下のように出力ファイルの有無を確認してください。
 
 <pre>
-# 音声合成結果をWAV_FILEに出力
-xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello&silent=true&wav_file=%s)' % urllib.quote(WAV_FILE))
+# 音声合成結果をWAVFILEに出力
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello&silent=true&wavfile=%s)' % urllib.quote(WAVFILE))
 # WAV_FILEの生成を確認
-while not os.path.exists(WAV_FILE):
+while not os.path.exists(WAVFILE):
   sleep(0.1)
 # 出力されたWAV_FILEを再生
-xbmc.executebuiltin('PlayMedia(%s)' % WAV_FILE)
+xbmc.executebuiltin('PlayMedia(%s)' % WAVFILE)
 </pre>

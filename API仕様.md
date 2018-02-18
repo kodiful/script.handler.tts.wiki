@@ -1,4 +1,4 @@
-RunPluginビルトイン関数を用いて、Kodiアドインから音声合成ソフトウェアラッパー（script.tts.wrapper）を利用できます。
+RunPluginビルトイン関数を用いて、Kodiアドインから音声合成ハンドラ（script.haldler.tts）を利用できます。
 以下は“hello”を音声合成して発話する簡単な実行例です。
 
 <pre>
@@ -9,7 +9,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 
 ### API仕様
 
-音声合成ソフトウェアラッパー（script.tts.wrapper）は以下の引数をサポートしています。
+音声合成ハンドラ（script.haldler.tts）は以下の引数をサポートします。
 
 |引数名|内容|指定しない場合|
 |:---|:---|:---|

@@ -9,7 +9,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.tts.wrapper/?text=hello)')
 
 ### API仕様
 
-音声合成ハンドラは以下の引数をサポートします。
+音声合成ハンドラは以下の引数を使用します。
 
 |引数名|内容|指定しない場合|
 |:---|:---|:---|

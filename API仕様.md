@@ -1,5 +1,5 @@
 RunPluginビルトイン関数を用いて、他のKodiアドオンから音声合成ハンドラを利用できます。
-以下は_hello_を音声合成して発話する簡単な実行例です。
+以下は _hello_ を音声合成して発話する簡単な実行例です。
 
 <pre>
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello)')

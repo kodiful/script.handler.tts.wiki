@@ -1,7 +1,7 @@
 ## Kodiアドオン：音声合成ハンドラ
 
 音声合成ハンドラは、日本語音声合成ソフトウェア[OpenJTalk](http://open-jtalk.sourceforge.net)、および英仏独ほかの多言語音声合成ソフトウェア[eSpeak](http://espeak.sourceforge.net)を、さまざまなKodiアドオンから利用するためのアドオンです。
-Kodiアドオンとの接続については[こちら](API仕様)をご覧ください。
+Kodiアドオンとの接続については[API仕様](API仕様)をご覧ください。
 
 事前に[OpenJTalk](http://open-jtalk.sourceforge.net)、[eSpeak](http://espeak.sourceforge.net)をインストールしてください。
 macOSでは、それぞれ、

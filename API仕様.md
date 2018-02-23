@@ -76,13 +76,11 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 
 <pre>
 # 音声合成結果をWAVFILEに出力
-addon = 'script.handler.email'
 text = 'hello'
 silent = 'true'
-wavfile = WAVFILE
-values = {'text':text, 'silent':silent, 'wavfile':wavfile}
+values = {'text':text, 'silent':silent, 'wavfile': WAVFILE}
 postdata = urllib.urlencode(values)
-xbmc.executebuiltin('RunPlugin(plugin://%s/?%s)' % (addon,postdata))
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?%s)' % (postdata))
 # WAV_FILEの生成を確認
 while not os.path.exists(WAVFILE):
   sleep(0.1)

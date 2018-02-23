@@ -5,7 +5,6 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから音声�
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?text=hello)')
 </pre>
 
-
 ### API仕様
 
 音声合成ハンドラのアドオンIDおよび引数は以下の通りです。
@@ -70,7 +69,6 @@ Japanese以外を選択した場合は、音声合成ソフトウェアとして
 |:---|:---|:---|
 |eSpeak|-s|speed*175|
 |OpenJTalk|-r|speed|
-
 
 ### ファイル出力の確認
 

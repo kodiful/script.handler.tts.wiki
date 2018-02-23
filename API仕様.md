@@ -81,9 +81,9 @@ silent = 'true'
 values = {'text':text, 'silent':silent, 'wavfile': WAVFILE}
 postdata = urllib.urlencode(values)
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?%s)' % (postdata))
-# WAV_FILEの生成を確認
+# WAVFILEの生成を確認
 while not os.path.exists(WAVFILE):
   sleep(0.1)
-# 出力されたWAV_FILEを再生
+# 出力されたWAVFILEを再生
 xbmc.executebuiltin('PlayMedia(%s)' % WAVFILE)
 </pre>

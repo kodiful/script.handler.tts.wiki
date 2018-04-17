@@ -80,7 +80,7 @@ text = 'hello'
 silent = 'true'
 values = {'text':text, 'silent':silent, 'wavfile': WAVFILE}
 postdata = urllib.urlencode(values)
-xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?%s)' % (postdata))
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.tts/?%s)' % (postdata))
 # WAVFILEの生成を確認
 while not os.path.exists(WAVFILE):
   sleep(0.1)
